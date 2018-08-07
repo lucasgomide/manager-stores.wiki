@@ -64,7 +64,7 @@ curl -X GET \
 }
 ```
 
-### searchClosestPDV
+### The closest POS with coverage
 
 *Request*
 
