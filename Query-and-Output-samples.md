@@ -1,6 +1,6 @@
 ### Creating a new POS.
 
-*Request*
+- **Request**
 ```bash
 curl -X POST \
   https://manager-stores.herokuapp.com/graphql \
@@ -9,7 +9,7 @@ curl -X POST \
   -d 'query=mutation%20%7BcreatePDV(tradingName%3A%20%22da%22%2C%20ownerName%3A%20%22dasda%22%2C%20document%3A%20%2222%22%2C%20address%3A%20%7Bcoordinates%3A%20%5B12%2C23%5D%7D%2C%20coverageArea%3A%20%7Bcoordinates%3A%20%5B%5B%5B%5B123%2C%20123%5D%5D%5D%5D%7D)%7Bdocument%20address%7Bid%20coordinates%7D%7D%7D'
 ```
 
-Payload decoded:
+- **Payload decoded**
 
 ```graphql
 mutation {
@@ -29,7 +29,7 @@ mutation {
 }
 ```
 
-*Response body*
+- **Response body**
 
 ```json
 {
@@ -44,7 +44,7 @@ mutation {
 
 ### Find a specific POS one
 
-*Request* 
+- **Request**
 
 ```bash
 curl -X GET \
@@ -52,7 +52,7 @@ curl -X GET \
   -H 'Cache-Control: no-cache' \
 ```
 
-*Response body*
+- **Response body**
 
 ```json
 {
@@ -66,7 +66,7 @@ curl -X GET \
 
 ### The closest POS with coverage
 
-*Request*
+- **Request**
 
 ```bash
 curl -X POST \
@@ -74,7 +74,7 @@ curl -X POST \
   -H 'Cache-Control: no-cache' \
 ```
 
-*Response body*
+- **Response body**
 
 ```json
 {
