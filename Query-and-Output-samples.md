@@ -48,8 +48,7 @@ mutation {
 
 ```bash
 curl -X GET \
-  'https://manager-stores.herokuapp.com/graphql?query={getPDV%28id:%2011%29{ownerName}}' \
-  -H 'Cache-Control: no-cache' \
+  'https://manager-stores.herokuapp.com/graphql?query=%7BgetPDV(id%3A%2011)%7BownerName%7D%7D'
 ```
 
 - **Response body**
@@ -69,9 +68,8 @@ curl -X GET \
 - **Request**
 
 ```bash
-curl -X POST \
-  'https://manager-stores.herokuapp.com/graphql?query={searchClosestPDV%28lng:%20-43.36556,%20lat:%20-22.99669%29{address{type%20coordinates}%20ownerName}}' \
-  -H 'Cache-Control: no-cache' \
+curl -X GET \
+  'https://manager-stores.herokuapp.com/graphql?query=%7BsearchClosestPDV(lng%3A%20-43.36556%2C%20lat%3A%20-22.99669)%7Baddress%7Btype%20coordinates%7D%20ownerName%7D%7D'
 ```
 
 - **Response body**
